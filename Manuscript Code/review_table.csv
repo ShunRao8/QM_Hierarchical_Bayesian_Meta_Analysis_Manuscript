@@ -1,0 +1,55 @@
+Study Identifier,Drug,Mechanism,Isotype,Molecular Weight,Intervention Dose,Dose Unit,Endpoints,Time Unit,Mean,SD,N,AUC unit,MeanOrg,SDOrg,CVOrg,AUC Unit Org
+Kalluri 2023,elezanumab,"anti-RGMa, against repulsive guidance molecule A",IgG1,146.44,150,mg,28,days,565.5,331.66,5,ug day/mL,565.5,331.66,586.5,ug day/mL
+Wu 2022,L9LS,antimalarial,,,350,mg,56,days,2152,423,5,ug day/mL,2152,423,,ug day/mL
+Ledgerwood 2015,VRC01,"anti-CD40 mAb, IgG1",IgG1,,350,mg,28,days,1250,266.67,5,ug day/mL,30000,6400,,ug h/mL
+Arm 2014,ligelizumab,"anti-lgE, IgG1k",IgG1,146.61,14,mg,14,days,21.33,5.75,8,ug day/mL,512,138,,h ug/mL
+Arm 2014,ligelizumab,"anti-lgE, IgG1k",IgG1,146.61,42,mg,14,days,72.5,26.88,7,ug day/mL,1740,645,,h ug/mL
+Arm 2014,ligelizumab,"anti-lgE, IgG1k",IgG1,146.61,140,mg,14,days,229.17,57.08,37,ug day/mL,5500,1370,,h ug/mL
+Arm 2014,ligelizumab,"anti-lgE, IgG1k",IgG1,146.61,280,mg,14,days,245.83,18.71,6,ug day/mL,5900,449,,h ug/mL
+Wensel 2011,denosumab,anti-RANKL,,147,60,mg,112,days,316,101,73,ug day/mL,316,101,,ug day/mL
+Montagna 2011,alemtuzumab,anti-CD52 mAb,IgG1,150,10,mg,0.5,days,0.37,0.23,29,ug day/mL,8.82,5.58,,ug h/mL
+Negrea 2011,veltuzumab,anti-CD20 mAb,IgG1,145.22,80,mg,28,days,532.4,498.7,3,ug day/mL,532.4,498.7,,day mg/L
+Negrea 2011,veltuzumab,anti-CD20 mAb,IgG1,145.22,160,mg,28,days,641.9,510.4,7,ug day/mL,641.9,510.4,,day mg/L
+Negrea 2011,veltuzumab,anti-CD20 mAb,IgG1,145.22,320,mg,28,days,1552.3,337.2,5,ug day/mL,1552.3,337.2,,day mg/L
+Fizazi 2009,denosumab,anti-RANKL,IgG2,144.72,180,mg,175,days,373,136,38,ug day/mL,373000,136000,,day ng/mL
+Montillo 2006,alemtuzumab,"anti-CD52 mAb, lgG1",IgG1,145.45,10,mg,0.5,days,0.37,0.1,16,ug day/mL,8.82,2.37,,ug h/mL
+Duffin 2016,ixekizumab,"anti-IL-17A mAb, lgG4",IgG4,146.16,80,mg,14,days,157,5.25,94,ug day/mL,157,5.25,,ug day/mL
+Sandborn 2016,GS-5745 mAb,"anti-matrix metalloproteinase-9, IgG4",IgG4,,150,mg,29,days,166.8,164.46,7,ug day/mL,166.8,164.46,98.6,ug day/mL
+Sloan-Lancaster 2018,LY3016859,"IgG4, bind TGF-? and epiregulin",IgG4,,50,mg,56,days,43.92,22.34,6,ug day/mL,43.92,22.34,,ug day/mL
+Kasper 2006,CNTO 1275,"IL-12/23 mAb, IgG1",IgG1,145.65,21,mg,56,days,84.05,64.36,4,ug day/mL,84.05,64.36,,ug day/mL
+Kasper 2006,CNTO 1275,"IL-12/23 mAb, IgG1",IgG1,145.65,52.5,mg,56,days,362.33,179.24,4,ug day/mL,362.33,179.24,,ug day/mL
+Kasper 2006,CNTO 1275,"IL-12/23 mAb, IgG1",IgG1,145.65,105,mg,56,days,553.16,206.12,4,ug day/mL,553.16,206.12,,ug day/mL
+Kasper 2006,CNTO 1275,"IL-12/23 mAb, IgG1",IgG1,145.65,210,mg,56,days,1095.1,296.91,4,ug day/mL,1095.1,296.91,,ug day/mL
+Schwabe 2018,BI655064,anti-CD40 mAb,,,80,mg,7,days,6.42,4.38,8,ug day/mL,154,105.2,68.3,ug h/mL
+Schwabe 2018,BI655064,anti-CD40 mAb,,,120,mg,7,days,35.42,12.18,8,ug day/mL,850,292.4,34.4,ug h/mL
+Schwabe 2018,BI655064,anti-CD40 mAb,,,180,mg,7,days,38.29,30.21,8,ug day/mL,919,725.09,78.9,ug h/mL
+Schwabe 2018,BI655064,anti-CD40 mAb,,,240,mg,7,days,67.92,42.52,8,ug day/mL,1630,1020.38,62.6,ug h/mL
+Zhang 2017,SAR252067,anti-LIGHT mAb,IgG1,141.8,40,mg,112,days,207,48.3,6,ug day/mL,207,48.3,,mg day/L
+Zhang 2017,SAR252067,anti-LIGHT mAb,IgG1,141.8,120,mg,112,days,698,298,6,ug day/mL,698,298,,mg day/L
+Zhang 2017,SAR252067,anti-LIGHT mAb,IgG1,141.8,300,mg,112,days,1970,941,6,ug day/mL,1970,941,,mg day/L
+Zhang 2017,SAR252067,anti-LIGHT mAb,IgG1,141.8,600,mg,112,days,2770,677,6,ug day/mL,2770,677,,mg day/L
+Zhang 2017,SAR252067,anti-LIGHT mAb,IgG1,141.8,900,mg,112,days,5530,1760,6,ug day/mL,5530,1760,,mg day/L
+Zhang 2017,SAR252067,anti-LIGHT mAb,IgG1,141.8,1200,mg,112,days,6350,1670,6,ug day/mL,6350,1670,,mg day/L
+Hua 2014,ATR107,anti-IL-21 mAb,IgG1,,30,mg,42,days,3.46,0.17,2,ug day/mL,183,4.03,2.2,ug hr/mL
+Hua 2014,ATR107,anti-IL-21 mAb,IgG1,,100,mg,42,days,37.46,1.99,3,ug day/mL,899,47.65,5.3,ug hr/mL
+Hua 2014,ATR107,anti-IL-21 mAb,IgG1,,300,mg,42,days,119.5,49.59,5,ug day/mL,2868,1190.22,41.5,ug hr/mL
+Zhuang 2016,guselkumab,anti-IL-23 mAb,IgG1,145.5,10,mg,112,days,14.93,6.57,5,ug day/mL,14.93,6.57,,ug day/mL
+Zhuang 2016,guselkumab,anti-IL-23 mAb,IgG1,145.5,30,mg,112,days,30.26,15.44,5,ug day/mL,30.26,15.44,,ug day/mL
+Zhuang 2016,guselkumab,anti-IL-23 mAb,IgG1,145.5,100,mg,112,days,108.48,79.22,5,ug day/mL,108.48,79.22,,ug day/mL
+Zhuang 2016,guselkumab,anti-IL-23 mAb,IgG1,145.5,300,mg,112,days,510.33,177.97,5,ug day/mL,510.33,177.97,,ug day/mL
+Baruch 2017,RG7652,anti-PCSK9,IgG1,144.84,10,mg,112,days,11.4,2.78,6,ug day/mL,11.4,2.78,24.4,ug day/mL
+Baruch 2017,RG7652,anti-PCSK9,IgG1,144.84,40,mg,112,days,55.2,13.36,6,ug day/mL,55.2,13.36,24.2,ug day/mL
+Baruch 2017,RG7652,anti-PCSK9,IgG1,144.84,150,mg,112,days,208,57.62,6,ug day/mL,208,57.62,27.7,ug day/mL
+Baruch 2017,RG7652,anti-PCSK9,IgG1,144.84,300,mg,112,days,833,322.37,6,ug day/mL,833,322.37,38.7,ug day/mL
+Baruch 2017,RG7652,anti-PCSK9,IgG1,144.84,600,mg,112,days,1430,440.44,6,ug day/mL,1430,440.44,30.8,ug day/mL
+Baruch 2017,RG7652,anti-PCSK9,IgG1,144.84,800,mg,112,days,1820,260.26,6,ug day/mL,1820,260.26,14.3,ug day/mL
+Kim 2015,BI655064,anti-CD40 mAb,,,80,mg,42,days,5.25,0.91,6,ug day/mL,126,21.92,17.4,ug h/mL
+Kim 2015,BI655064,anti-CD40 mAb,,,120,mg,42,days,46.25,21.83,6,ug day/mL,1110,523.92,47.2,ug h/mL
+Kim 2015,BI655064,anti-CD40 mAb,,,180,mg,42,days,120.83,72.98,6,ug day/mL,2900,1751.6,60.4,ug h/mL
+Kim 2015,BI655064,anti-CD40 mAb,,,240,mg,42,days,236.67,124.01,6,ug day/mL,5680,2976.32,52.4,ug h/mL
+Kurrasch 2013,ofatumumab,anti-CD20 mAb,IgG1,145.94,30,mg,29,days,7.92,1.33,4,ug day/mL,7919,1330.39,168,ng day/mL
+Kurrasch 2013,ofatumumab,anti-CD20 mAb,IgG1,145.94,60,mg,29,days,38.01,5.4,4,ug day/mL,38014,5397.99,142,ng day/mL
+Kurrasch 2013,ofatumumab,anti-CD20 mAb,IgG1,145.94,100,mg,29,days,50.6,1.8,3,ug day/mL,50603,1796.41,35.5,ng day/mL
+Trial 2024,ponsegromab,anti-GDF15,IgG1,145.5,200,mg,7,days,21.84,2,8,ug day/mL,5500,6240,,ng day/mL
+Trial 2024,ponsegromab,anti-GDF15,IgG1,145.5,200,mg,14,days,59,5,8,ug day/mL,4500,4378,,ng day/mL
+Trial 2024,ponsegromab,anti-GDF15,IgG1,145.5,200,mg,21,days,82.4,10,8,ug day/mL,2169,2308,,ng day/mL
